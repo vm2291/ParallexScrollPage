@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="title desc">
+  <title id="title">Warm forest path</title>
+  <desc id="desc">Tall trees with soft light and a winding path, painted in mellow greens and gold.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7f4e7"/>
+      <stop offset="100%" stop-color="#cfe9d1"/>
+    </linearGradient>
+    <linearGradient id="trunk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6e4f3a"/>
+      <stop offset="100%" stop-color="#8b5e41"/>
+    </linearGradient>
+    <radialGradient id="light" cx="50%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#fff7d6" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#fff7d6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#bg)"/>
+  <rect width="100%" height="100%" fill="url(#light)"/>
+
+  <!-- trunks -->
+  <g fill="url(#trunk)" opacity="0.95">
+    <rect x="120" y="120" width="36" height="960" rx="18"/>
+    <rect x="300" y="80" width="42" height="1000" rx="20"/>
+    <rect x="520" y="140" width="30" height="940" rx="15"/>
+    <rect x="760" y="100" width="38" height="980" rx="19"/>
+    <rect x="980" y="70" width="36" height="1010" rx="18"/>
+    <rect x="1200" y="130" width="34" height="940" rx="17"/>
+    <rect x="1420" y="90" width="40" height="990" rx="20"/>
+    <rect x="1660" y="150" width="32" height="930" rx="16"/>
+  </g>
+
+  <!-- leaves canopy -->
+  <g fill="#6fbf83" opacity="0.85">
+    <ellipse cx="180" cy="120" rx="160" ry="80"/>
+    <ellipse cx="360" cy="100" rx="180" ry="90"/>
+    <ellipse cx="560" cy="130" rx="160" ry="80"/>
+    <ellipse cx="820" cy="110" rx="200" ry="95"/>
+    <ellipse cx="1060" cy="120" rx="180" ry="85"/>
+    <ellipse cx="1280" cy="130" rx="170" ry="80"/>
+    <ellipse cx="1500" cy="110" rx="190" ry="90"/>
+    <ellipse cx="1720" cy="140" rx="160" ry="78"/>
+  </g>
+
+  <!-- path -->
+  <path d="M 0 1080 C 240 960, 420 940, 600 880 C 840 800, 1080 760, 1320 780 C 1600 805, 1760 900, 1920 960 L 1920 1080 Z" fill="#f1d8a8" opacity="0.95"/>
+  <path d="M 0 1080 C 280 1020, 460 1000, 720 940 C 980 880, 1280 860, 1920 920 L 1920 1080 Z" fill="#e7c995" opacity="0.9"/>
+</svg>

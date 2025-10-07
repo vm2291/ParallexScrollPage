@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="title desc">
+  <title id="title">Stone bridge over a blue river</title>
+  <desc id="desc">A calm river with reeds and a soft stone bridge arching over the water.</desc>
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d7efff"/>
+      <stop offset="100%" stop-color="#eef7ff"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7cc6ff"/>
+      <stop offset="100%" stop-color="#4aa3df"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#sky2)"/>
+  <rect y="620" width="100%" height="460" fill="url(#water)"/>
+
+  <!-- hills -->
+  <path d="M0 660 C 260 540, 520 560, 820 660 C 1080 740, 1320 720, 1620 660 C 1760 630, 1860 640, 1920 660 L 1920 780 L 0 780 Z" fill="#98d2a4"/>
+
+  <!-- bridge -->
+  <g>
+    <path d="M260 640 C 560 520, 1360 520, 1660 640 L 1660 700 C 1360 580, 560 580, 260 700 Z" fill="#c9c3b7"/>
+    <path d="M260 640 C 560 520, 1360 520, 1660 640" stroke="#a8a194" stroke-width="10" fill="none"/>
+    <!-- pillars -->
+    <g fill="#b9b3a7">
+      <rect x="360" y="640" width="16" height="60"/>
+      <rect x="620" y="620" width="16" height="80"/>
+      <rect x="960" y="610" width="16" height="90"/>
+      <rect x="1300" y="620" width="16" height="80"/>
+      <rect x="1560" y="640" width="16" height="60"/>
+    </g>
+  </g>
+
+  <!-- reeds -->
+  <g stroke="#3c8f6a" stroke-width="6" stroke-linecap="round">
+    <path d="M160 1080 C 170 1000, 190 960, 200 900"/>
+    <path d="M220 1080 C 230 1000, 250 960, 260 900"/>
+    <path d="M300 1080 C 310 1000, 330 960, 340 900"/>
+    <path d="M1540 1080 C 1530 1000, 1510 960, 1500 900"/>
+    <path d="M1600 1080 C 1590 1000, 1570 960, 1560 900"/>
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Whispers of the Wind — Parallax Story</title>
+    <meta name="description" content="A short, cozy parallax scrolling story with gentle animations and Ghibli-inspired art." />
+    <link rel="preload" href="assets/images/sky_morning.svg" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <noscript>
+      <div class="no-js">This story has soft animations. Please enable JavaScript for the full experience.</div>
+    </noscript>
+
+    <!-- Scroll progress bar -->
+    <div id="progress" aria-hidden="true"></div>
+
+    <!-- Scene 1 -->
+    <section class="parallax bg-1" aria-label="Morning sky over quiet hills">
+      <div class="overlay">
+        <h1>Whispers of the Wind</h1>
+        <p>Momo woke with the sun and heard a gentle tune in the breeze.</p>
+      </div>
+    </section>
+
+    <!-- Scene 2 -->
+    <section class="parallax bg-2" aria-label="Green hills and a small village">
+      <div class="overlay">
+        <p class="reveal">To follow it, she packed bread and a peach and walked toward the hills.</p>
+      </div>
+    </section>
+
+    <!-- Scene 3 -->
+    <section class="parallax bg-3" aria-label="Warm forest path with soft light">
+      <div class="overlay">
+        <p class="reveal">The song led into the forest. The trees swayed softly, like they knew the way.</p>
+      </div>
+    </section>
+
+    <!-- Scene 4 -->
+    <section class="parallax bg-4" aria-label="Stone bridge over a blue river">
+      <div class="overlay">
+        <p class="reveal">It grew louder by the river. A small fox looked at her, then at the bridge, as if to guide her on.</p>
+      </div>
+    </section>
+
+    <!-- Scene 5 -->
+    <section class="parallax bg-5" aria-label="Fields with a train in the distance">
+      <div class="overlay">
+        <p class="reveal">Beyond the bridge were wide fields. A tiny train rolled past, keeping time with the tune.</p>
+      </div>
+    </section>
+
+    <!-- Scene 6 -->
+    <section class="parallax bg-6" aria-label="Night sky full of bright stars">
+      <div class="overlay">
+        <p class="reveal final-line">By evening, the sound led her back to her door. The wind finished its song, and home felt full and warm.</p>
+      </div>
+      <div class="cta" aria-hidden="true">
+        <button class="again" aria-label="Read again" hidden>Read again</button>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+  </html>

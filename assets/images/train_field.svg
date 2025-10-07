@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="title desc">
+  <title id="title">Golden fields and a tiny train</title>
+  <desc id="desc">Warm fields with tracks and a small train moving across the horizon.</desc>
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef6d9"/>
+      <stop offset="100%" stop-color="#dff1ff"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd889"/>
+      <stop offset="100%" stop-color="#e8b85e"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#sky3)"/>
+  <path d="M0 780 C 260 760, 540 760, 820 790 C 1100 820, 1400 820, 1920 800 L 1920 1080 L 0 1080 Z" fill="url(#field)"/>
+
+  <!-- tracks -->
+  <g stroke="#875f2a" stroke-width="10">
+    <path d="M0 880 L 1920 860"/>
+    <path d="M0 920 L 1920 900"/>
+  </g>
+  <g stroke="#5a3a16" stroke-width="4">
+    <g id="ties">
+      <path d="M160 870 L 160 930"/>
+      <path d="M280 868 L 280 928"/>
+      <path d="M400 866 L 400 926"/>
+      <path d="M520 864 L 520 924"/>
+      <path d="M640 862 L 640 922"/>
+      <path d="M760 860 L 760 920"/>
+      <path d="M880 858 L 880 918"/>
+      <path d="M1000 856 L 1000 916"/>
+      <path d="M1120 854 L 1120 914"/>
+      <path d="M1240 852 L 1240 912"/>
+      <path d="M1360 850 L 1360 910"/>
+      <path d="M1480 848 L 1480 908"/>
+      <path d="M1600 846 L 1600 906"/>
+      <path d="M1720 844 L 1720 904"/>
+    </g>
+  </g>
+
+  <!-- tiny train -->
+  <g transform="translate(980,760)">
+    <rect x="0" y="0" width="120" height="40" rx="6" fill="#34495e"/>
+    <rect x="110" y="-20" width="40" height="60" rx="6" fill="#2d3e50"/>
+    <rect x="10" y="10" width="26" height="18" fill="#9cd2ff"/>
+    <rect x="42" y="10" width="26" height="18" fill="#9cd2ff"/>
+    <rect x="74" y="10" width="26" height="18" fill="#9cd2ff"/>
+    <circle cx="26" cy="46" r="10" fill="#1a252f"/>
+    <circle cx="64" cy="46" r="10" fill="#1a252f"/>
+    <circle cx="100" cy="46" r="10" fill="#1a252f"/>
+    <ellipse cx="130" cy="752" rx="40" ry="10" fill="#000" opacity="0.2"/>
+    <!-- puff -->
+    <g fill="#ffffff" opacity="0.8">
+      <circle cx="140" cy="-30" r="16"/>
+      <circle cx="160" cy="-50" r="20"/>
+      <circle cx="184" cy="-70" r="24"/>
+    </g>
+  </g>
+</svg>

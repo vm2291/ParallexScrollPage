@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="title desc">
+  <title id="title">Morning sky over distant hills</title>
+  <desc id="desc">A warm dawn gradient, soft clouds, and pale mountains. Cozy, gentle colors.</desc>
+  <defs>
+    <linearGradient id="gradSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd6a5"/>
+      <stop offset="40%" stop-color="#f9e5c1"/>
+      <stop offset="100%" stop-color="#cbe7ff"/>
+    </linearGradient>
+    <linearGradient id="gradSun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff2c1"/>
+      <stop offset="100%" stop-color="#ffd28d"/>
+    </linearGradient>
+    <filter id="blurSmall" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#gradSky)"/>
+
+  <!-- sun -->
+  <circle cx="320" cy="220" r="140" fill="url(#gradSun)" opacity="0.85"/>
+
+  <!-- clouds -->
+  <g fill="#ffffff" opacity="0.85" filter="url(#blurSmall)">
+    <ellipse cx="540" cy="180" rx="180" ry="70"/>
+    <ellipse cx="720" cy="200" rx="210" ry="80"/>
+    <ellipse cx="1100" cy="150" rx="230" ry="85"/>
+    <ellipse cx="1450" cy="230" rx="260" ry="95"/>
+  </g>
+
+  <!-- distant mountains -->
+  <g opacity="0.55">
+    <path d="M0 760 C 220 650, 420 660, 640 760 C 860 860, 1060 820, 1280 760 C 1500 700, 1720 730, 1920 800 L 1920 1080 L 0 1080 Z" fill="#a9b9cc"/>
+    <path d="M0 820 C 220 730, 420 740, 640 820 C 860 900, 1120 860, 1360 820 C 1580 780, 1760 800, 1920 860 L 1920 1080 L 0 1080 Z" fill="#c6d6e6"/>
+  </g>
+</svg>
